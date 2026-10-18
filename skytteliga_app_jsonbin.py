@@ -250,6 +250,8 @@ def visa_skytteliga():
         _,
     ) = berakna_skytteliga()
 
+    totalt_antal_mal = sum(total.values())
+
     skyttar = [
         (spelare, mal)
         for spelare, mal in total.items()
@@ -263,12 +265,14 @@ def visa_skytteliga():
     for placering, (spelare, mal) in enumerate(skyttar, start=1):
         matcher = len(antal_matcher[spelare])
         snitt = mal / matcher if matcher else 0
+        andel = (mal / totalt_antal_mal * 100) if totalt_antal_mal else 0
 
         rows.append(
             {
                 "Plats": placering,
                 "Spelare": spelare,
                 "Mål": mal,
+                "Målandel": f"{round(andel, 1)}%",
                 "Snitt mål/match": round(snitt, 1),
             }
         )
@@ -279,6 +283,7 @@ def visa_skytteliga():
             "Plats": st.column_config.NumberColumn(width="small", alignment="left"),
             "Spelare": st.column_config.TextColumn(width="medium", alignment="left"),
             "Mål": st.column_config.NumberColumn(width="small", alignment="left"),
+            "Målandel": st.column_config.TextColumn(width="small", alignment="left"),
             "Snitt mål/match": st.column_config.NumberColumn(
                 format="%.1f",
                 width="medium",

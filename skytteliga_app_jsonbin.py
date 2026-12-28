@@ -403,7 +403,7 @@ def visa_startskarm():
             """
             <div class="tumba-hero">
                 <h1>🏆 IFK Tumba P13 – Skytteliga 26/27</h1>
-                <p>Lägg en bild som <code>startskarm.png</code> i repot (eller ange <code>STARTSKARM_BILD</code> i Secrets) för att byta startskärm.</p>
+                <p>Lägg en bild som <code>startskarm.jpeg</code> i repot (eller ange <code>STARTSKARM_BILD</code> i Secrets) för att byta startskärm.</p>
             </div>
             """,
             unsafe_allow_html=True,

@@ -87,15 +87,16 @@ st.markdown(
 
 
 def visa_startskarm():
-    bild_sokvag = APP_DIR / STARTSKARM_BILD
+    filnamn = STARTSKARM_BILD or "startskarm.jpeg"
+    bild_sokvag = APP_DIR / filnamn
     if bild_sokvag.exists():
         st.image(str(bild_sokvag), use_container_width=True)
     else:
         st.markdown(
-            """
+            f"""
             <div class="tumba-hero">
                 <h1>🏆 IFK Tumba P13 – Skytteliga 26/27</h1>
-                <p>Lägg en bild i repots rot (eller ange <code>STARTSKARM_BILD</code> i Secrets) för att byta startskärm.</p>
+                <p>Lägg en bild som {filnamn} i repot (eller ange STARTSKARM_BILD i Secrets) för att byta startskärm.</p>
             </div>
             """,
             unsafe_allow_html=True,

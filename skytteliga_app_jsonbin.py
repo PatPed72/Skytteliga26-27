@@ -29,14 +29,14 @@ try:
     GITHUB_REPO = st.secrets["GITHUB_REPO"]
     GITHUB_BRANCH = st.secrets.get("GITHUB_BRANCH", "main")
     GITHUB_DATA_PATH = st.secrets.get("GITHUB_DATA_PATH", "skytteliga_data.json")
-    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.png")
+    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.jpeg")
 except Exception:
     ADMIN_LOSENORD = ""
     GITHUB_TOKEN = ""
     GITHUB_REPO = ""
     GITHUB_BRANCH = "main"
     GITHUB_DATA_PATH = "skytteliga_data.json"
-    STARTSKARM_BILD = "startskarm.png"
+    STARTSKARM_BILD = "startskarm.jpeg"
 
 GITHUB_API = "https://api.github.com"
 

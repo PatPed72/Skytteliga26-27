@@ -17,9 +17,10 @@ import streamlit as st
 # ------------------------------------------------------------
 
 from pathlib import Path
-
 APP_DIR = Path(__file__).resolve().parent
 bild_sökväg = APP_DIR / STARTSKARM_BILD
+if bild_sökväg.exists():
+    st.image(str(bild_sökväg), use_container_width=True)
 st.set_page_config(
     page_title="IFK Tumba - Skytteliga 26/27",
     page_icon="🏆",

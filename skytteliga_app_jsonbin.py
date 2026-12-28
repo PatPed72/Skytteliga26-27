@@ -19,14 +19,6 @@ import streamlit as st
 from pathlib import Path
 import streamlit as st
 
-APP_DIR = Path(__file__).resolve().parent
-
-try:
-    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.jpg")
-except Exception:
-    STARTSKARM_BILD = "startskarm.jpg"
-if bild_sökväg.exists():
-    st.image(str(bild_sökväg), use_container_width=True)
 st.set_page_config(
     page_title="IFK Tumba - Skytteliga 26/27",
     page_icon="🏆",
@@ -34,20 +26,22 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
+APP_DIR = Path(__file__).resolve().parent
+
 try:
     ADMIN_LOSENORD = st.secrets["ADMIN_PASSWORD"]
     GITHUB_TOKEN = st.secrets["GITHUB_TOKEN"]
     GITHUB_REPO = st.secrets["GITHUB_REPO"]
     GITHUB_BRANCH = st.secrets.get("GITHUB_BRANCH", "main")
     GITHUB_DATA_PATH = st.secrets.get("GITHUB_DATA_PATH", "skytteliga_data.json")
-    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.jpeg")
+    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.jpg")
 except Exception:
     ADMIN_LOSENORD = ""
     GITHUB_TOKEN = ""
     GITHUB_REPO = ""
     GITHUB_BRANCH = "main"
     GITHUB_DATA_PATH = "skytteliga_data.json"
-    STARTSKARM_BILD = "startskarm.jpeg"
+    STARTSKARM_BILD = "startskarm.jpg"
 
 GITHUB_API = "https://api.github.com"
 
@@ -92,6 +86,22 @@ st.markdown(
 )
 
 
+def visa_startskarm():
+    bild_sokvag = APP_DIR / STARTSKARM_BILD
+    if bild_sokvag.exists():
+        st.image(str(bild_sokvag), use_container_width=True)
+    else:
+        st.markdown(
+            """
+            <div class="tumba-hero">
+                <h1>🏆 IFK Tumba P13 – Skytteliga 26/27</h1>
+                <p>Lägg en bild i repots rot (eller ange <code>STARTSKARM_BILD</code> i Secrets) för att byta startskärm.</p>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+
 def github_headers():
     if not GITHUB_TOKEN or not GITHUB_REPO:
         raise RuntimeError(
@@ -107,8 +117,6 @@ def github_headers():
 
 def github_data_url():
     return f"{GITHUB_API}/repos/{GITHUB_REPO}/contents/{GITHUB_DATA_PATH}"
-
-
 # ------------------------------------------------------------
 # 2. SPELARE & MATCHER
 # ------------------------------------------------------------

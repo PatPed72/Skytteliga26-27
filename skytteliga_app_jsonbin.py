@@ -103,7 +103,7 @@ def github_data_url():
 # ------------------------------------------------------------
 
 SPELARE = [
-    "Arvid", "Charlie", "Ebrahim", "George", "Ivar",
+    "Anas", "Arvid", "Charlie", "Ebrahim", "George", "Ivar",
     "Jimmy", "Leo", "Linus", "Luca", "Mattias",
     "Michael", "Noel", "Olle", "Sebastian",
     "Jayden", "Timur", "Victor", "Widar",

@@ -16,6 +16,10 @@ import streamlit as st
 # 1. KONFIGURATION
 # ------------------------------------------------------------
 
+from pathlib import Path
+
+APP_DIR = Path(__file__).resolve().parent
+bild_sökväg = APP_DIR / STARTSKARM_BILD
 st.set_page_config(
     page_title="IFK Tumba - Skytteliga 26/27",
     page_icon="🏆",

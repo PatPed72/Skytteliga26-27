@@ -17,8 +17,14 @@ import streamlit as st
 # ------------------------------------------------------------
 
 from pathlib import Path
+import streamlit as st
+
 APP_DIR = Path(__file__).resolve().parent
-bild_sökväg = APP_DIR / STARTSKARM_BILD
+
+try:
+    STARTSKARM_BILD = st.secrets.get("STARTSKARM_BILD", "startskarm.jpg")
+except Exception:
+    STARTSKARM_BILD = "startskarm.jpg"
 if bild_sökväg.exists():
     st.image(str(bild_sökväg), use_container_width=True)
 st.set_page_config(

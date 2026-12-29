@@ -172,31 +172,6 @@
     }
   },
   {
-    "id": "1a2627d1-6406-4c60-83f9-aeb83f24bf08",
-    "match": "IFK Tumba HK 1 - Gustavsbergs IF HK",
-    "matchtyp": "Seriespel",
-    "trupp": [
-      "Arvid",
-      "Ebrahim",
-      "Jimmy",
-      "Leo",
-      "Linus",
-      "Luca",
-      "Timur",
-      "Widar"
-    ],
-    "mal_per_spelare": {
-      "Arvid": 1,
-      "Ebrahim": 1,
-      "Jimmy": 12,
-      "Leo": 1,
-      "Linus": 2,
-      "Luca": 0,
-      "Timur": 2,
-      "Widar": 11
-    }
-  },
-  {
     "id": "7967252e-55ed-4719-b25f-cd4e0a8be251",
     "match": "IFK Tumba HK 1 - Gustavsbergs IF HK",
     "matchtyp": "Seriespel",

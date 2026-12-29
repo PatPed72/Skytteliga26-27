@@ -195,5 +195,28 @@
       "Timur": 3,
       "Widar": 11
     }
+  },
+  {
+    "id": "8d7a7d49-f95a-4a36-85b2-2c895917aa4c",
+    "match": "Hammarby IF HF 1 - IFK Tumba HK 1",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Linus",
+      "Sebastian",
+      "Timur",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 1,
+      "Charlie": 1,
+      "Jimmy": 6,
+      "Linus": 1,
+      "Sebastian": 9,
+      "Timur": 2,
+      "Widar": 5
+    }
   }
 ]

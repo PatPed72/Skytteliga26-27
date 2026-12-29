@@ -128,17 +128,6 @@
     }
   },
   {
-    "id": "1e86fb1e-5b45-49ea-9309-73733bf51c85",
-    "match": "Skuru IK 1 - IFK Tumba HK 1",
-    "matchtyp": "Seriespel",
-    "trupp": [
-      "Okänd"
-    ],
-    "mal_per_spelare": {
-      "Okänd": 1
-    }
-  },
-  {
     "id": "7967252e-55ed-4719-b25f-cd4e0a8be251",
     "match": "IFK Tumba HK 1 - Gustavsbergs IF HK",
     "matchtyp": "Seriespel",

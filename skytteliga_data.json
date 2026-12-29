@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "bec5ba87-4802-487a-8d6a-bdca1078e146",
+    "match": "IFK Tumba HK 1 - Spånga HK",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Charlie",
+      "Ebrahim",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Ebrahim": 0,
+      "Jimmy": 2,
+      "Leo": 0,
+      "Linus": 0,
+      "Luca": 0,
+      "Michael": 0,
+      "Noel": 0,
+      "Olle": 0,
+      "Sebastian": 6,
+      "Timur": 3,
+      "Victor": 0,
+      "Widar": 8
+    }
+  }
+]

@@ -1,16 +1,15 @@
 [
   {
     "id": "ad7124d1-d310-46a7-8481-e43c3aa972f9",
-    "match": "IFK Tumba HK 1 - Spånga HK",
+    "match": "Huddinge HK - IFK Tumba HK 1",
     "matchtyp": "Seriespel",
     "trupp": [
       "Charlie",
-      "Ebrahim",
       "Jimmy",
       "Leo",
       "Linus",
       "Luca",
-      "Noel",
+      "Michael",
       "Olle",
       "Sebastian",
       "Timur",
@@ -19,17 +18,16 @@
     ],
     "mal_per_spelare": {
       "Charlie": 0,
-      "Ebrahim": 0,
-      "Jimmy": 2,
+      "Jimmy": 9,
       "Leo": 0,
-      "Linus": 0,
+      "Linus": 2,
       "Luca": 0,
-      "Noel": 0,
-      "Olle": 0,
+      "Michael": 1,
+      "Olle": 3,
       "Sebastian": 6,
-      "Timur": 3,
+      "Timur": 1,
       "Victor": 0,
-      "Widar": 8
+      "Widar": 14
     }
   },
   {

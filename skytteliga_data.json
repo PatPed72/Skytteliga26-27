@@ -64,5 +64,40 @@
       "Victor": 0,
       "Widar": 14
     }
+  },
+  {
+    "id": "ca33d66a-f66b-4fd0-b43a-92daf4129822",
+    "match": "IFK Tumba HK 1 - Sannadals SK",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Charlie",
+      "George",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "George": 0,
+      "Jimmy": 5,
+      "Leo": 0,
+      "Linus": 2,
+      "Luca": 0,
+      "Michael": 0,
+      "Noel": 2,
+      "Olle": 0,
+      "Sebastian": 3,
+      "Timur": 5,
+      "Victor": 0,
+      "Widar": 11
+    }
   }
 ]

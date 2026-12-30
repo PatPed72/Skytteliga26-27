@@ -289,5 +289,42 @@
       "Victor": 0,
       "Widar": 12
     }
+  },
+  {
+    "id": "6f843ec8-9ca1-4021-af6f-0254b3efaa6c",
+    "match": "Skuru IK 2 - IFK Tumba HK 2",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Charlie",
+      "Ebrahim",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Olle",
+      "Sebastian",
+      "Jayden",
+      "Timur",
+      "Victor",
+      "Widar",
+      "Okänd"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Ebrahim": 0,
+      "Jimmy": 7,
+      "Leo": 1,
+      "Linus": 0,
+      "Luca": 0,
+      "Michael": 0,
+      "Olle": 0,
+      "Sebastian": 5,
+      "Jayden": 0,
+      "Timur": 3,
+      "Victor": 0,
+      "Widar": 5,
+      "Okänd": 2
+    }
   }
 ]

@@ -1,38 +1,5 @@
 [
   {
-    "id": "e0fc14a2-e31f-46b2-9a01-6042753b8330",
-    "match": "Skuru IK 1 - IFK Tumba HK 1",
-    "matchtyp": "Seriespel",
-    "trupp": [
-      "Charlie",
-      "Ebrahim",
-      "Jimmy",
-      "Leo",
-      "Linus",
-      "Luca",
-      "Olle",
-      "Sebastian",
-      "Timur",
-      "Victor",
-      "Widar",
-      "Okänd"
-    ],
-    "mal_per_spelare": {
-      "Charlie": 0,
-      "Ebrahim": 0,
-      "Jimmy": 4,
-      "Leo": 1,
-      "Linus": 0,
-      "Luca": 0,
-      "Olle": 0,
-      "Sebastian": 5,
-      "Timur": 4,
-      "Victor": 0,
-      "Widar": 5,
-      "Okänd": 1
-    }
-  },
-  {
     "id": "7967252e-55ed-4719-b25f-cd4e0a8be251",
     "match": "IFK Tumba HK 1 - Gustavsbergs IF HK",
     "matchtyp": "Seriespel",

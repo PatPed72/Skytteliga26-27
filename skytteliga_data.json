@@ -431,5 +431,34 @@
       "Victor": 0,
       "Widar": 5
     }
+  },
+  {
+    "id": "aaff2816-c971-4054-86f5-2c5483f1f38e",
+    "match": "IFK Tumba HK - Tyresö Handboll",
+    "matchtyp": "ÖB",
+    "trupp": [
+      "Ebrahim",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Ebrahim": 0,
+      "Jimmy": 1,
+      "Leo": 0,
+      "Linus": 2,
+      "Noel": 1,
+      "Olle": 0,
+      "Sebastian": 5,
+      "Timur": 3,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]

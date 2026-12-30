@@ -326,5 +326,42 @@
       "Widar": 5,
       "Okänd": 2
     }
+  },
+  {
+    "id": "55d2c66f-5e87-4c57-ba51-acb049dc202d",
+    "match": "IFK Tumba HK 2 - Lidingö SK 2",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Ebrahim",
+      "George",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Noel",
+      "Olle",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 1,
+      "Charlie": 1,
+      "Ebrahim": 1,
+      "George": 0,
+      "Jimmy": 6,
+      "Leo": 1,
+      "Linus": 2,
+      "Luca": 0,
+      "Michael": 1,
+      "Noel": 0,
+      "Olle": 0,
+      "Timur": 2,
+      "Victor": 0,
+      "Widar": 9
+    }
   }
 ]

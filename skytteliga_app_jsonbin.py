@@ -166,6 +166,9 @@ MATCHER_OB = [
     "IFK Tumba HK - Tyresö Handboll",
     "Skogås HK - IFK Tumba HK",
     "Huddinge HK - IFK Tumba HK",
+    "Tyresö Handboll - IFK Tumba HK",
+    "Årsta AIK HF - IFK Tumba HK",
+    "IFK Tumba HK - Skå IK Grön",
 ]
 
 MATCHER = MATCHER_SERIE + MATCHER_OB

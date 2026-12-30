@@ -491,5 +491,36 @@
       "Widar": 7,
       "Okänd": 2
     }
+  },
+  {
+    "id": "3c7e4be8-ca0a-4e79-a5cd-76fcb70bb369",
+    "match": "Huddinge HK - IFK Tumba HK",
+    "matchtyp": "ÖB",
+    "trupp": [
+      "Ebrahim",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar",
+      "Okänd"
+    ],
+    "mal_per_spelare": {
+      "Ebrahim": 0,
+      "Jimmy": 2,
+      "Leo": 0,
+      "Linus": 1,
+      "Noel": 1,
+      "Olle": 0,
+      "Sebastian": 3,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 8,
+      "Okänd": 2
+    }
   }
 ]

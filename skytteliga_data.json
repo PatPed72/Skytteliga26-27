@@ -363,5 +363,38 @@
       "Victor": 0,
       "Widar": 9
     }
+  },
+  {
+    "id": "439b44ed-ad8d-4751-bc2d-49f07756d424",
+    "match": "Skogås HK - IFK Tumba HK 2",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Arvid",
+      "George",
+      "Ivar",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 2,
+      "George": 0,
+      "Ivar": 0,
+      "Jimmy": 3,
+      "Leo": 1,
+      "Linus": 1,
+      "Luca": 0,
+      "Michael": 1,
+      "Sebastian": 6,
+      "Timur": 2,
+      "Victor": 0,
+      "Widar": 9
+    }
   }
 ]

@@ -157,5 +157,36 @@
       "Victor": 0,
       "Widar": 11
     }
+  },
+  {
+    "id": "3359ec66-d5a0-4310-bd72-5ab20596296f",
+    "match": "IFK Tumba HK 1 - Gustavsbergs IF HK",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 1,
+      "Charlie": 1,
+      "Jimmy": 6,
+      "Leo": 0,
+      "Linus": 1,
+      "Luca": 0,
+      "Noel": 0,
+      "Sebastian": 9,
+      "Timur": 2,
+      "Victor": 0,
+      "Widar": 5
+    }
   }
 ]

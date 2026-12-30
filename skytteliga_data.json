@@ -398,5 +398,38 @@
       "Victor": 0,
       "Widar": 9
     }
+  },
+  {
+    "id": "98a22201-499e-40bf-9ffa-85624f108336",
+    "match": "IFK Tumba HK 2 - Tyresö Handboll 2",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Charlie",
+      "Ebrahim",
+      "Ivar",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Michael",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Ebrahim": 0,
+      "Ivar": 0,
+      "Jimmy": 4,
+      "Leo": 1,
+      "Linus": 1,
+      "Luca": 1,
+      "Michael": 0,
+      "Sebastian": 4,
+      "Timur": 2,
+      "Victor": 0,
+      "Widar": 5
+    }
   }
 ]

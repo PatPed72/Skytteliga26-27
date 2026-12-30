@@ -66,5 +66,34 @@
       "Victor": 0,
       "Widar": 11
     }
+  },
+  {
+    "id": "ea2e8478-ebd1-43a7-97c0-87b6b364bdde",
+    "match": "IFK Tumba HK 1 - Täby HBK 1",
+    "matchtyp": "Seriespel",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 3,
+      "Charlie": 0,
+      "Jimmy": 2,
+      "Leo": 0,
+      "Linus": 7,
+      "Luca": 0,
+      "Sebastian": 8,
+      "Timur": 1,
+      "Victor": 0,
+      "Widar": 9
+    }
   }
 ]

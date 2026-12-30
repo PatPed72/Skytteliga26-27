@@ -370,6 +370,7 @@
     "matchtyp": "Seriespel",
     "trupp": [
       "Arvid",
+      "Ebrahim",
       "George",
       "Ivar",
       "Jimmy",
@@ -384,6 +385,7 @@
     ],
     "mal_per_spelare": {
       "Arvid": 2,
+      "Ebrahim": 2,
       "George": 0,
       "Ivar": 0,
       "Jimmy": 3,

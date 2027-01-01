@@ -679,5 +679,36 @@
       "Victor": 0,
       "Widar": 6
     }
+  },
+  {
+    "id": "78d647f6-5938-4926-8af3-2fb287d0214f",
+    "match": "Skåre HK - IFK Tumba HK",
+    "matchtyp": "Hellton",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 2,
+      "Charlie": 0,
+      "Jimmy": 5,
+      "Leo": 2,
+      "Linus": 1,
+      "Luca": 0,
+      "Olle": 2,
+      "Sebastian": 0,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]

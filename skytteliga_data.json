@@ -865,5 +865,36 @@
       "Victor": 0,
       "Widar": 4
     }
+  },
+  {
+    "id": "8ac6aca2-a839-4965-bf4b-9e4fd147d8b7",
+    "match": "DJK Waldbüttelbrunn - IFK Tumba HK",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 1,
+      "Jimmy": 3,
+      "Leo": 2,
+      "Linus": 1,
+      "Luca": 0,
+      "Noel": 0,
+      "Olle": 0,
+      "Sebastian": 3,
+      "Timur": 1,
+      "Victor": 0,
+      "Widar": 3
+    }
   }
 ]

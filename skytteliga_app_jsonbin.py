@@ -191,9 +191,9 @@ MATCHER_LUNDASPELEN = [
 MATCHER = MATCHER_SERIE + MATCHER_OB + MATCHER_HELLTON + MATCHER_LUNDASPELEN
 
 MATCHTYPER = [
-    "Seriespelen",
+    "Serie",
     "ÖB",
-    "Lunda",
+    "Lundaspelen",
     "Hellton",
 ]
 

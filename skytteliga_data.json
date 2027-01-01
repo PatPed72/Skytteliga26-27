@@ -710,5 +710,36 @@
       "Victor": 0,
       "Widar": 6
     }
+  },
+  {
+    "id": "97abb715-d2f1-4d90-a5a7-069fdc5f120e",
+    "match": "IFK Tumba HK - Täby HBK 1",
+    "matchtyp": "Hellton",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 0,
+      "Charlie": 0,
+      "Jimmy": 2,
+      "Leo": 1,
+      "Linus": 4,
+      "Luca": 0,
+      "Olle": 1,
+      "Sebastian": 0,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 8
+    }
   }
 ]

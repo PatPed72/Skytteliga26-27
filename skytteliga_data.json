@@ -615,5 +615,38 @@
       "Victor": 0,
       "Widar": 4
     }
+  },
+  {
+    "id": "be57d60a-48ac-4fea-9a56-c2e3117ac5f5",
+    "match": "IFK Tumba HK - Mölndals HF",
+    "matchtyp": "Hellton",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar",
+      "Okänd"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 0,
+      "Charlie": 0,
+      "Jimmy": 2,
+      "Leo": 0,
+      "Linus": 0,
+      "Luca": 0,
+      "Olle": 1,
+      "Sebastian": 2,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 7,
+      "Okänd": 1
+    }
   }
 ]

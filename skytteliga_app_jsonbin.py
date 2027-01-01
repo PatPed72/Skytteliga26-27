@@ -171,6 +171,23 @@ MATCHER_OB = [
     "IFK Tumba HK - Skå IK Grön",
 ]
 
+MATCHER_HELLTON = [
+    "IFK Tumba HK - Mölndals HF",
+    "Kvibergs HK - IFK Tumba HK",
+    "Skåre HK - IFK Tumba HK",
+    "IFK Tumba HK - Täby HBK 1",
+]
+
+MATCHER_LUNDASPELEN = [
+    "Staffanstorp HK - IFK Tumba HK",
+    "IFK Tumba HK - Furesø Håndbold 2",
+    "IFK Tumba HK - HSG Rodgau nieder roden",
+    "IFK Tumba HK - Lugi HF 1",
+    "DJK Waldbüttelbrunn - IFK Tumba HK",
+    "IFK Tumba HK - HK Malmö",
+    "IFK Tumba HK - Hvidovre IF 2",
+
+]
 MATCHER = MATCHER_SERIE + MATCHER_OB
 
 MATCHTYPER = [

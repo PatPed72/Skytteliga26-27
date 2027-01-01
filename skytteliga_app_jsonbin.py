@@ -188,10 +188,10 @@ MATCHER_LUNDASPELEN = [
     "IFK Tumba HK - Hvidovre IF 2",
 
 ]
-MATCHER = MATCHER_SERIE + MATCHER_OB
+MATCHER = MATCHER_SERIE + MATCHER_OB + MATCHER_HELLTON + MATCHER_LUNDASPELEN
 
 MATCHTYPER = [
-    "Seriespel",
+    "Seriespelen",
     "ÖB",
     "Lunda",
     "Hellton",

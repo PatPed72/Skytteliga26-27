@@ -803,5 +803,36 @@
       "Victor": 0,
       "Widar": 6
     }
+  },
+  {
+    "id": "5514147d-5d80-403e-858c-01011bb1163f",
+    "match": "IFK Tumba HK - HSG Rodgau nieder roden",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Jimmy": 6,
+      "Leo": 0,
+      "Linus": 1,
+      "Luca": 0,
+      "Noel": 2,
+      "Olle": 1,
+      "Sebastian": 6,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]

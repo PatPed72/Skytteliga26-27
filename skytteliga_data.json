@@ -896,5 +896,38 @@
       "Victor": 0,
       "Widar": 3
     }
+  },
+  {
+    "id": "1af392df-e308-4e7d-84c4-34c01b8abfff",
+    "match": "IFK Tumba HK - HK Malmö",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar",
+      "Okänd"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Jimmy": 2,
+      "Leo": 0,
+      "Linus": 2,
+      "Luca": 0,
+      "Noel": 2,
+      "Olle": 1,
+      "Sebastian": 2,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 6,
+      "Okänd": 1
+    }
   }
 ]

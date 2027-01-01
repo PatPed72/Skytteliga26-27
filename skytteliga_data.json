@@ -741,5 +741,36 @@
       "Victor": 0,
       "Widar": 8
     }
+  },
+  {
+    "id": "8a2473ef-71f5-4b44-a48b-01ef6fa80806",
+    "match": "Staffanstorp HK - IFK Tumba HK",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 1,
+      "Jimmy": 2,
+      "Leo": 2,
+      "Linus": 3,
+      "Luca": 0,
+      "Noel": 2,
+      "Olle": 0,
+      "Sebastian": 0,
+      "Timur": 0,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]

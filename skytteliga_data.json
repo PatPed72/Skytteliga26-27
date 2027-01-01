@@ -772,5 +772,36 @@
       "Victor": 0,
       "Widar": 6
     }
+  },
+  {
+    "id": "79b87204-03d8-4e7b-ade1-2cca1787d311",
+    "match": "IFK Tumba HK - Furesø Håndbold 2",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 1,
+      "Jimmy": 3,
+      "Leo": 0,
+      "Linus": 0,
+      "Luca": 0,
+      "Noel": 0,
+      "Olle": 2,
+      "Sebastian": 10,
+      "Timur": 4,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]

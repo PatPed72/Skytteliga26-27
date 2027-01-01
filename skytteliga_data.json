@@ -834,5 +834,36 @@
       "Victor": 0,
       "Widar": 6
     }
+  },
+  {
+    "id": "25d59921-86f2-453a-bf0b-d5c3dc80d7ae",
+    "match": "IFK Tumba HK - Lugi HF 1",
+    "matchtyp": "Lundaspelen",
+    "trupp": [
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Noel",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Charlie": 0,
+      "Jimmy": 3,
+      "Leo": 2,
+      "Linus": 1,
+      "Luca": 0,
+      "Noel": 0,
+      "Olle": 0,
+      "Sebastian": 2,
+      "Timur": 1,
+      "Victor": 0,
+      "Widar": 4
+    }
   }
 ]

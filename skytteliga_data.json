@@ -648,5 +648,36 @@
       "Widar": 7,
       "Okänd": 1
     }
+  },
+  {
+    "id": "3f4415d0-e126-4dee-bdec-24b432fd2694",
+    "match": "Kvibergs HK - IFK Tumba HK",
+    "matchtyp": "Hellton",
+    "trupp": [
+      "Arvid",
+      "Charlie",
+      "Jimmy",
+      "Leo",
+      "Linus",
+      "Luca",
+      "Olle",
+      "Sebastian",
+      "Timur",
+      "Victor",
+      "Widar"
+    ],
+    "mal_per_spelare": {
+      "Arvid": 1,
+      "Charlie": 0,
+      "Jimmy": 4,
+      "Leo": 4,
+      "Linus": 3,
+      "Luca": 0,
+      "Olle": 1,
+      "Sebastian": 5,
+      "Timur": 2,
+      "Victor": 0,
+      "Widar": 6
+    }
   }
 ]
